@@ -30,13 +30,13 @@
 16. Starts using **dynamic hybrid grip** which are **feliform-like fingertip** and **panda-like** grips with relaxed fingers. In **feliform-like fingertip** grip, using only middle of the thumb finger's tip to control and move the mouse and I called it **thumb grip**. In **panda-like** grip, holding the mouse securely with the middle of the thumb's pane without tension and move the mouse with wrist (from palm area) in all types of games
 
 > [!IMPORTANT]
-**In addition to pinky, ring and thumb fingers, the pressure is also applied from the point and middle fingers with the lowest tension, which makes my aiming significantly accurate and also prevents fingers from fatigue and unnwanted wrist or hand rotation. Let your brain understands the difference between tension and pressure on mouse. I mean if the amount of pressure on mouse is increased, it doesn't ruin your aiming, but the higher tension does (tight fingers' muscles or tight mouse gripping)**
+**That pressure which is applied from the point and middle fingers is needed and it's something unavoidable. Let your brain understands the difference between tension and pressure on mouse. I mean if the amount of pressure on mouse is increased, it doesn't ruin your aiming, but the higher tension does (tight fingers' muscles or tight mouse gripping)**
 
 > [!IMPORTANT]
 **I personally tested over 200 grips and came to the conclusion that there is no difference between these grips which I will tell you the full story below. Even with palm, you can be as comfortable, fast and smooth as claw and fingertip. Don't pay too much attention to what the ESports coaches say and play with whichever grip you are most comfortable with**
 
 > [!WARNING]
-**The mouse friction that are created by pressure on the mouse are also felt on glass mouse pads or skypads, but it's not noticeable; In any case, if the friction level is too high (specially in horizontal aiming), compensate for this friction by strafing. BTW take care of mouse skate durability or surface of mouse pads**
+**The mouse friction that are created by pressure on the mouse are also felt on glass mouse pads or skypads; in any case, if the friction level is too high (specially in horizontal aiming), compensate for this friction by strafing. BTW take care of mouse skate durability or surface of mouse pads**
 
 > [!WARNING]
 For the mouse correct rotating position, the left side of the mouse is slightly touching to the thumb muscle which means the mouse is aligned with the wrist, forearm and elbow to perform a perfect aim (without diagonal movement); so I don't need a third-party app like **raw accel** for mouse rotation and acceleration for aiming
